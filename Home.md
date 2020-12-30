@@ -4,4 +4,4 @@ With this project you can learn how to record the MIC input of an Android device
 
 This uses the Google OBOE library.
 
-This will also teach you the basics of Android C++ NDK programming.
+This will also teach you the basics of Android C++ NDK programming (and JNI).
